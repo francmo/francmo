@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @francmo
 - 👀 I’m interested in ...programming Max 
-- 🌱 I’m currently learning ...Max
+- 🌱 I’m currently learning ...
 - 💞️ I’m looking to collaborate on ...creating patch
-- 📫 How to reach me ...francescomariano@gmail.com
+- 📫 How to reach me ...francomaria973@gmail.com
 
 <!---
 francmo/francmo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
