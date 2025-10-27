@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @francmo
-- 👀 I’m interested in ...programming Max 
+- 👀 I’m interested in ...programming  
 - 🌱 I’m currently learning ...
 - 💞️ I’m looking to collaborate on ...creating patch
 - 📫 How to reach me ...francomaria973@gmail.com
